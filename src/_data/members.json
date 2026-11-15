@@ -47,7 +47,7 @@
       "title": "Undergraduates",
       "people": [
         { "name": "Sarah Alwakeel", "role": "Undergraduate Researcher", "photo": null, "bio": null, "links": {} },
-        { "name": "Lucas Chi", "role": "Undergraduate Researcher", "photo": null, "bio": null, "links": {} },
+        { "name": "Lucas Chi", "role": "Undergraduate Researcher", "photo": "/assets/images/lucas-chi.jpg", "bio": null, "links": {} },
         { "name": "Audrey Watson", "role": "Undergraduate Researcher", "photo": null, "bio": null, "links": {} }
       ]
     }
