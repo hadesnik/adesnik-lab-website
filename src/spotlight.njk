@@ -1,0 +1,106 @@
+---
+layout: layouts/page.njk
+permalink: /trainee-spotlight/
+heroImage: /assets/images/banner-alumni.jpg
+title: Trainee Spotlight
+eyebrow: Former trainees
+intro: Former Adesnik Lab trainees now lead their own research groups around the world. Here is what they are working on today.
+description: Former Adesnik Lab trainees who now run their own labs — their research, recent papers, and honors.
+---
+
+{#
+  One full-screen panel per trainee, in the order listed in
+  src/_data/spotlight.json. A sticky index under the page hero jumps to each
+  panel and highlights whichever one is on screen (scroll-spy in main.js).
+#}
+
+<nav class="spot-index" aria-label="Trainees on this page" data-spot-index>
+  <div class="wrap">
+    <ol class="spot-index__list">
+      {% for t in spotlight.trainees %}
+        <li>
+          <a class="spot-index__link" href="#{{ t.id }}" data-spot-link>
+            <span class="spot-index__avatar" aria-hidden="true">
+              <img src="{{ t.photo }}" alt="" loading="lazy" {% if t.photoPosition %}style="object-position: {{ t.photoPosition }}"{% endif %} />
+            </span>
+            <span class="spot-index__name">{{ t.name }}</span>
+          </a>
+        </li>
+      {% endfor %}
+    </ol>
+  </div>
+</nav>
+
+{% for t in spotlight.trainees %}
+  <section
+    class="spotlight{% if loop.index is even %} spotlight--alt{% endif %}"
+    id="{{ t.id }}"
+    aria-labelledby="{{ t.id }}-name"
+    data-spotlight
+  >
+    <div class="wrap spotlight__grid">
+      <figure class="spotlight__photo" data-reveal>
+        <img
+          src="{{ t.photo }}"
+          alt="Portrait of {{ t.name }}"
+          loading="lazy"
+          {% if t.photoPosition %}style="object-position: {{ t.photoPosition }}"{% endif %}
+        />
+        <span class="spotlight__num" aria-hidden="true">{{ "0" ~ loop.index }}</span>
+      </figure>
+
+      <div class="spotlight__body" data-reveal>
+        {% if t.adesnikLab %}<p class="eyebrow">{{ t.adesnikLab }}</p>{% endif %}
+        <h2 class="spotlight__name" id="{{ t.id }}-name">{{ t.name }}</h2>
+        <p class="spotlight__position">
+          {{ t.position }}<br />
+          <span class="spotlight__institution">{{ t.institution }}</span>
+        </p>
+
+        <h3 class="spotlight__label">The lab today</h3>
+        <p class="spotlight__research">{{ t.research }}</p>
+
+        {# The trainee's own work only (published or bioRxiv), newest first. #}
+        {% if t.papers and t.papers.length %}
+          <h3 class="spotlight__label">Recent work</h3>
+          <ul class="spot-papers">
+            {% for p in t.papers %}
+              <li>
+                <a class="spot-paper" href="https://doi.org/{{ p.doi }}">
+                  <span class="spot-paper__journal">{% if p.journal == "bioRxiv" %}bioRxiv preprint{% else %}{{ p.journal }}{% endif %} · {{ p.year }}</span>
+                  <span class="spot-paper__title">{{ p.title }}</span>
+                  <span class="spot-paper__authors">{{ p.authors | boldAuthor(t.citeAs) | safe }}</span>
+                </a>
+              </li>
+            {% endfor %}
+          </ul>
+        {% endif %}
+
+        {% if t.awards and t.awards.length %}
+          <h3 class="spotlight__label">Selected honors</h3>
+          <ul class="spot-awards">
+            {% for a in t.awards %}
+              <li>
+                <span class="spot-awards__year">{{ a.year }}</span>
+                <span>{{ a.name }}</span>
+              </li>
+            {% endfor %}
+          </ul>
+        {% endif %}
+
+        <p class="spotlight__cta">
+          <a class="btn btn--outline" href="{{ t.lab.url }}">Visit the {{ t.lab.name }} →</a>
+        </p>
+      </div>
+    </div>
+  </section>
+{% endfor %}
+
+<section class="section spot-foot">
+  <div class="wrap">
+    <p class="people-foot">
+      Many more former members have gone on to faculty positions, industry, and medicine.
+      <a href="/alumni/">See all alumni →</a>
+    </p>
+  </div>
+</section>

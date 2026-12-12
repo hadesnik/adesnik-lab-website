@@ -153,6 +153,47 @@
   });
 })();
 
+// Trainee spotlight scroll-spy: mark the index link for whichever trainee
+// panel is crossing the middle of the screen, and keep that link visible
+// when the index scrolls sideways (narrow screens).
+(function () {
+  const index = document.querySelector("[data-spot-index]");
+  if (!index || !("IntersectionObserver" in window)) return;
+  const list = index.querySelector("ol");
+  const links = Array.from(index.querySelectorAll("[data-spot-link]"));
+  const byId = {};
+  links.forEach(function (a) {
+    byId[a.getAttribute("href").slice(1)] = a;
+  });
+
+  function setActive(id) {
+    links.forEach(function (a) {
+      if (a === byId[id]) a.setAttribute("aria-current", "true");
+      else a.removeAttribute("aria-current");
+    });
+    const link = byId[id];
+    if (link && list.scrollWidth > list.clientWidth) {
+      // Scroll only the index strip, never the page.
+      const left = link.offsetLeft - (list.clientWidth - link.offsetWidth) / 2;
+      list.scrollTo({ left: Math.max(0, left), behavior: "smooth" });
+    }
+  }
+
+  // A 0-height band at the vertical middle of the viewport: the panel that
+  // overlaps it is the one being read.
+  const io = new IntersectionObserver(
+    function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) setActive(e.target.id);
+      });
+    },
+    { rootMargin: "-50% 0px -50% 0px" }
+  );
+  document.querySelectorAll("[data-spotlight]").forEach(function (s) {
+    io.observe(s);
+  });
+})();
+
 // Open external links in a new tab so the lab site stays open. Internal
 // navigation keeps the same tab; mailto/tel links are left untouched.
 (function () {

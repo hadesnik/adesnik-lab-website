@@ -1,0 +1,363 @@
+{
+  "note": "Trainee Spotlight page (/trainee-spotlight/). Trainees appear in this order. Facts were researched in December 2026 from each lab's own website, university pages, PubMed/CrossRef and funder announcements; 'sources' lists them for re-checking and is not shown on the page. 'papers' lists the trainee's own work only — published papers or bioRxiv preprints, never Adesnik Lab papers — newest first, linked by DOI; 'citeAs' is the name bolded in each author list. Awards are listed newest first.",
+  "trainees": [
+    {
+      "id": "ian-oldenburg",
+      "name": "Ian Oldenburg",
+      "photo": "/assets/images/ian-oldenburg.jpg",
+      "adesnikLab": "Adesnik Lab postdoc · 2014–2022",
+      "position": "Assistant Professor of Neuroscience and Cell Biology",
+      "institution": "Rutgers Robert Wood Johnson Medical School",
+      "lab": {
+        "name": "Oldenburg Lab",
+        "url": "https://oldenburglab.com/"
+      },
+      "research": "The Oldenburg Lab studies how specific patterns of neural activity in the motor cortex give rise to behavior and action. Rather than only correlating activity with movement, the lab uses multiphoton holographic optogenetics to write precise patterns of activity into distributed cells in behaving animals, testing which features of that activity — which cells fire, at what rate, and with what timing — actually drive action.",
+      "citeAs": "Oldenburg IA",
+      "papers": [
+        {
+          "title": "Design Tradeoffs in High Resolution, Large Field-of-View 3D All-Optical Control of Neural Circuits",
+          "authors": "Gruszka B, Hasegawa M, Oldenburg IA",
+          "journal": "bioRxiv",
+          "year": 2026,
+          "doi": "10.64898/2026.10.28.762619"
+        },
+        {
+          "title": "The Importance of Synchrony in the Neural Control of Movement",
+          "authors": "Hasegawa M, Gruszka B, Finch MS, Athreya VJ, Milstein AD, Oldenburg IA",
+          "journal": "bioRxiv",
+          "year": 2026,
+          "doi": "10.64898/2026.06.26.734805"
+        }
+      ],
+      "awards": [
+        {
+          "year": 2026,
+          "name": "Pew Biomedical Scholar"
+        },
+        {
+          "year": 2026,
+          "name": "Klingenstein Fellowship Award in Neuroscience"
+        },
+        {
+          "year": 2026,
+          "name": "Rutgers Health Chancellor Award for Excellence in Basic Sciences Research (Early Career)"
+        },
+        {
+          "year": 2024,
+          "name": "NIH Director's New Innovator Award"
+        },
+        {
+          "year": 2024,
+          "name": "Searle Scholar"
+        },
+        {
+          "year": 2019,
+          "name": "NIH Pathway to Independence Award (K99/R00)"
+        }
+      ],
+      "sources": [
+        "https://oldenburglab.com/",
+        "https://cabm.rutgers.edu/person/ian-anton-oldenburg",
+        "https://cabm.rutgers.edu/research/oldenburg-lab/research",
+        "https://www.rutgers.edu/news/two-researchers-earn-pew-honors-their-work-neuroscience",
+        "https://cabm.rutgers.edu/news/congratulations-ian-oldenburg-2026-klingenstein-fellowship-award-neuroscience-recipient",
+        "https://cabm.rutgers.edu/news/congratulations-ian-oldenburg-2026-rutgers-health-chancellor-award-recipient",
+        "https://cabm.rutgers.edu/news/congratulations-ian-oldenburg-recipient-nih-directors-new-innovator-award",
+        "https://searlescholars.org/2024/05/23/scholars-for-2024/",
+        "https://reporter.nih.gov/project-details/9647390"
+      ]
+    },
+    {
+      "id": "hyeyoung-shin",
+      "name": "Hyeyoung Shin",
+      "photo": "/assets/images/hyeyoung-shin.jpg",
+      "photoPosition": "50% 10%",
+      "adesnikLab": "Adesnik Lab postdoc · 2019–2023",
+      "position": "Assistant Professor, School of Biological Sciences",
+      "institution": "Seoul National University",
+      "lab": {
+        "name": "Shin Lab",
+        "url": "https://biosci.snu.ac.kr/neuroshin/en"
+      },
+      "research": "The Shin Lab (Neural Dynamics Laboratory) studies the neural mechanisms of perception, treating perception not as a faithful copy of the senses but as an inference of the most likely objects given sensory evidence and prior expectations. A central question is the spatial and temporal scale of communication between cortical areas across the sensory hierarchy. The lab combines two-photon imaging, two-photon holographic optogenetics and electrophysiology with machine-learning decoding of neural populations and network simulation.",
+      "citeAs": "Shin H",
+      "papers": [
+        {
+          "title": "The neural code of perceptual inference",
+          "authors": "Shin H",
+          "journal": "Molecular Brain",
+          "year": 2026,
+          "doi": "10.1186/s13041-026-01299-x"
+        },
+        {
+          "title": "Intrinsic geometry of trial-to-trial variability in primary visual cortex is optimal for robust representation of visual similarity",
+          "authors": "Kim J, Shin H",
+          "journal": "bioRxiv",
+          "year": 2025,
+          "doi": "10.1101/2025.06.30.662469"
+        }
+      ],
+      "awards": [
+        {
+          "year": 2024,
+          "name": "National Research Foundation of Korea Excellent Young Researcher grant"
+        },
+        {
+          "year": 2023,
+          "name": "Samsung Science & Technology Foundation research award"
+        },
+        {
+          "year": 2022,
+          "name": "Weill Neurohub Fellowship"
+        },
+        {
+          "year": 2020,
+          "name": "Joukowsky Family Foundation Outstanding Dissertation Award, Brown University"
+        },
+        {
+          "year": 2013,
+          "name": "Fulbright Graduate Study Award"
+        }
+      ],
+      "sources": [
+        "https://biosci.snu.ac.kr/neuroshin/en",
+        "https://biosci.snu.ac.kr/en/people/faculty?mode=view&profidx=108",
+        "https://biosci.snu.ac.kr/neuroshin/en/board/news",
+        "https://brainscience.snu.ac.kr/upload/professor/vitae/20230621_090255_230.pdf",
+        "https://samsungstf.org/ssrfPr/mobile/researcher/viewResearcher.do?idx=792",
+        "https://graduateschool.brown.edu/news/2020-05-21/leaders-their-fields",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12586158/"
+      ]
+    },
+    {
+      "id": "julia-veit",
+      "name": "Julia Veit",
+      "photo": "/assets/images/julia-veit.jpg",
+      "adesnikLab": "Adesnik Lab postdoc · 2014–2019",
+      "position": "Professor of Molecular Neurobiology, Brain Research Institute",
+      "institution": "University of Bremen, Germany",
+      "lab": {
+        "name": "Veit Lab",
+        "url": "https://www.veitlab.de/"
+      },
+      "research": "The Veit Lab studies how distributed circuits in the visual system encode visual information, coordinate their activity, and give rise to perception. The lab is especially interested in the roles of different inhibitory neuron types — SST, VIP and PV interneurons — in visually induced gamma oscillations, figure–ground perception, and the encoding of local and global motion. Working in awake, behaving mice, it combines Neuropixels recordings, cell-type-specific optogenetics and behavior.",
+      "citeAs": "Veit J",
+      "papers": [
+        {
+          "title": "A population approach to cortical GABAergic interneuron function",
+          "authors": "Letzkus JJ, Sprekeler H, … Veit J, … Geiger JRP, Bartos M",
+          "journal": "Neuron",
+          "year": 2026,
+          "doi": "10.1016/j.neuron.2026.01.028"
+        },
+        {
+          "title": "Lights, contrast, action! Disentangling visually induced oscillations",
+          "authors": "Ramanathan C, Veit J",
+          "journal": "Neuron",
+          "year": 2025,
+          "doi": "10.1016/j.neuron.2025.06.008"
+        }
+      ],
+      "awards": [
+        {
+          "year": 2024,
+          "name": "Allen Institute OpenScope project (lead investigator)"
+        },
+        {
+          "year": 2019,
+          "name": "DFG Emmy Noether Independent Research Group"
+        },
+        {
+          "year": 2016,
+          "name": "Swiss National Science Foundation Advanced Postdoc.Mobility Fellowship"
+        },
+        {
+          "year": 2014,
+          "name": "Swiss National Science Foundation Early Postdoc.Mobility Fellowship"
+        }
+      ],
+      "sources": [
+        "https://www.veitlab.de/",
+        "https://www.veitlab.de/cv",
+        "https://www.uni-bremen.de/en/veitlab",
+        "https://www.uni-bremen.de/en/veitlab/research",
+        "https://www.uni-bremen.de/en/university/university-communication-and-marketing/all-news/details/we-welcome-professor-julia-veit-to-the-faculty-of-biology-chemistry",
+        "https://gepris.dfg.de/gepris/projekt/423175063",
+        "https://www.eurekalert.org/news-releases/1051471",
+        "https://data.snf.ch/grants/grant/164719",
+        "https://data.snf.ch/grants/grant/155172"
+      ]
+    },
+    {
+      "id": "nicolas-pegard",
+      "name": "Nicolas Pégard",
+      "photo": "/assets/images/nicolas-pegard.jpg",
+      "adesnikLab": "Adesnik & Waller Labs postdoc · 2014–2018",
+      "position": "Associate Professor, Applied Physical Sciences & Biomedical Engineering",
+      "institution": "University of North Carolina at Chapel Hill",
+      "lab": {
+        "name": "Pégard Lab",
+        "url": "https://www.nicolaspegard.com/"
+      },
+      "research": "The Pégard Lab develops advanced optical instrumentation for biology, neuroscience and medicine. Rather than reconstructing conventional images, it builds task-based optical instruments that use light to measure or manipulate biological samples, drawing on computational microscopy, holography and machine learning. Its primary focus is neuroscience: technologies that monitor and manipulate neural activity with optogenetics and calcium or voltage reporters.",
+      "citeAs": "Pégard NC",
+      "papers": [
+        {
+          "title": "Compressive streak microscopy for fast sampling of fluorescent reporters of neural activity",
+          "authors": "Cai C, Traubert O, Tormes-Vaquerano J, Eybposh MH, Turaga SC, Rodriguez-Romaguera J, Naumann EA, Pégard NC",
+          "journal": "Neurophotonics",
+          "year": 2025,
+          "doi": "10.1117/1.NPh.12.2.025013"
+        },
+        {
+          "title": "DeepCGH: 3D computer-generated holography using deep learning",
+          "authors": "Eybposh MH, Caira NW, Atisa M, Chakravarthula P, Pégard NC",
+          "journal": "Optics Express",
+          "year": 2020,
+          "doi": "10.1364/OE.399624"
+        }
+      ],
+      "awards": [
+        {
+          "year": 2023,
+          "name": "Alfred P. Sloan Research Fellowship"
+        },
+        {
+          "year": 2022,
+          "name": "Kavli Foundation Innovation Grant"
+        },
+        {
+          "year": 2021,
+          "name": "Beckman Young Investigator Award"
+        },
+        {
+          "year": 2018,
+          "name": "Burroughs Wellcome Fund Career Award at the Scientific Interface"
+        }
+      ],
+      "sources": [
+        "https://www.nicolaspegard.com/home",
+        "https://aps.unc.edu/faculty_listing/",
+        "https://orcid.org/0000-0003-2868-7118",
+        "https://college.unc.edu/2023/12/optimizing-optics/",
+        "https://www.med.unc.edu/neuroscience/please-join-neuroscience-center-leadership-in-congratulating-dr-nicolas-pegard-on-being-selected-as-a-2021-beckman-young-investigator",
+        "https://kavlifoundation.org/news/sculpting-light-illuminating-the-brain",
+        "https://mcb.berkeley.edu/node/1040"
+      ]
+    },
+    {
+      "id": "yi-xue",
+      "name": "Yi Xue",
+      "photo": "/assets/images/yi-xue.jpg",
+      "adesnikLab": "Waller & Adesnik Labs postdoc · 2019–2022",
+      "position": "Associate Professor, Department of Biomedical Engineering",
+      "institution": "University of California, Davis",
+      "lab": {
+        "name": "COBI Lab",
+        "url": "https://cobi.ucdavis.edu/"
+      },
+      "research": "The Computational Optics for Biomedical Imaging (COBI) Lab develops advanced imaging techniques by jointly designing optical systems and computational algorithms. Its work centers on deep-tissue imaging — including two-photon microscopy with scattering correction for imaging deep in the living mouse brain — and on multimodal imaging that captures fluorescence-labeled and label-free structures in the same sample, alongside holographic optogenetic stimulation. Applications span neuroscience, cellular biomechanics and cancer metastasis.",
+      "citeAs": "Xue Y",
+      "papers": [
+        {
+          "title": "Fluorescence-illuminated diffraction tomography using explicit neural fields",
+          "authors": "He R, Li Y, Chen J, … Gilchrist AE, Xue Y",
+          "journal": "Nature Communications",
+          "year": 2026,
+          "doi": "10.1038/s41467-026-78326-x"
+        },
+        {
+          "title": "Scattering correction through Fourier-domain intensity coupling in two-photon microscopy (2P-FOCUS)",
+          "authors": "Zepeda D, Li Y, Xue Y",
+          "journal": "Photonics Research",
+          "year": 2025,
+          "doi": "10.1364/prj.544387"
+        }
+      ],
+      "awards": [
+        {
+          "year": 2025,
+          "name": "NSF CAREER Award"
+        },
+        {
+          "year": 2024,
+          "name": "NIH Maximizing Investigators' Research Award (MIRA, R35)"
+        },
+        {
+          "year": null,
+          "name": "Weill Neurohub Fellowship"
+        },
+        {
+          "year": null,
+          "name": "JenLab Young Investigator Award"
+        }
+      ],
+      "sources": [
+        "https://bme.ucdavis.edu/people/yi-xue",
+        "https://cobi.ucdavis.edu/",
+        "https://web.archive.org/web/20251015060238/https://cobi.ucdavis.edu/research",
+        "https://engineering.ucdavis.edu/news/yi-xue-receives-nsf-career-award-advance-biomedical-imaging-research",
+        "https://engineering.ucdavis.edu/news/yi-xue-receives-nih-award-19m-maximize-research-potential-optics",
+        "https://elifesciences.org/articles/73266",
+        "https://web.archive.org/web/20211020235538/https://adesnik.berkeley.edu/people/yi-xue/"
+      ]
+    },
+    {
+      "id": "scott-pluta",
+      "name": "Scott Pluta",
+      "photo": "/assets/images/scott-pluta.jpg",
+      "adesnikLab": "Adesnik Lab postdoc · 2012–2017",
+      "position": "Visiting Scientist, Brain Research Institute",
+      "institution": "University of Bremen, Germany",
+      "lab": {
+        "name": "Pluta Lab",
+        "url": "https://www.plutalab.com/"
+      },
+      "research": "The Pluta Lab studies the neural mechanisms underlying sensory perception, sensory-guided behavior and sensorimotor loops — where sensation meets action. Using genetically targeted optogenetic tools, the lab dissects how specific circuits contribute to behavior and the neural code, with a focus on the midbrain superior colliculus, a hub that integrates sensory, motor and intentional information, and on how brain regions represent space that is actively scanned by moving sensors.",
+      "citeAs": "Pluta SR",
+      "papers": [
+        {
+          "title": "Bilateral integration in somatosensory cortex is controlled by behavioral relevance",
+          "authors": "Park H, Keri HVS, Yoo C, Bi C, Pluta SR",
+          "journal": "Nature Neuroscience",
+          "year": 2025,
+          "doi": "10.1038/s41593-025-01960-z"
+        },
+        {
+          "title": "Whisking and locomotion are jointly represented in superior colliculus neurons",
+          "authors": "Chinta S, Pluta SR",
+          "journal": "PLOS Biology",
+          "year": 2025,
+          "doi": "10.1371/journal.pbio.3003087"
+        },
+        {
+          "title": "Neural mechanisms for the localization of unexpected external motion",
+          "authors": "Chinta S, Pluta SR",
+          "journal": "Nature Communications",
+          "year": 2023,
+          "doi": "10.1038/s41467-023-41755-z"
+        }
+      ],
+      "awards": [
+        {
+          "year": 2021,
+          "name": "Showalter Trust Research Award, Purdue University"
+        },
+        {
+          "year": 2019,
+          "name": "Whitehall Foundation Research Grant"
+        }
+      ],
+      "sources": [
+        "https://www.uni-bremen.de/en/veitlab/team",
+        "https://www.plutalab.com/research",
+        "https://web.archive.org/web/20250328064341/https://www.bio.purdue.edu/People/profile/spluta.html",
+        "https://www.bio.purdue.edu/news/articles/2025/pluta-lab-uncovers-how-the-brain-keeps-track-of-movement-and-sensation-in-real-time.html",
+        "https://www.purdue.edu/newsroom/purduetoday/releases/2021/Q4/showalter-trust-honors-three-new-scholars,-funds-11-early-career-faculty.html",
+        "https://web.archive.org/web/20200701030831/http://www.whitehall.org/recipients/",
+        "https://www.plutalab.com/people"
+      ]
+    }
+  ]
+}

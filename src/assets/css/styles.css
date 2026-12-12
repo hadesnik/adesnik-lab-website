@@ -1090,6 +1090,319 @@ p {
   color: var(--muted);
 }
 
+/* Trainee spotlight: a sticky index of trainees, then one screen-filling
+   panel per trainee (photo beside research, paper, honors, lab link). */
+.spot-index {
+  position: sticky;
+  top: 60px; /* height of the scrolled (compact) site header */
+  z-index: 40;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: saturate(140%) blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.spot-index__list {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0.55rem 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.spot-index__list::-webkit-scrollbar {
+  display: none;
+}
+.spot-index__link {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.3rem 0.75rem 0.3rem 0.3rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--muted);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+.spot-index__link:hover {
+  color: var(--navy);
+  background: var(--paper-2);
+}
+.spot-index__link[aria-current="true"] {
+  color: var(--navy-900);
+  background: var(--paper-2);
+}
+.spot-index__avatar {
+  width: 34px;
+  height: 34px;
+  flex: none;
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--navy);
+  box-shadow: 0 0 0 2px transparent;
+  transition: box-shadow 0.25s ease;
+}
+.spot-index__link[aria-current="true"] .spot-index__avatar {
+  box-shadow: 0 0 0 2px var(--gold);
+}
+.spot-index__avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 25%;
+}
+
+.spotlight {
+  /* Fill the screen below the header + index, so each trainee is seen
+     one at a time as the page scrolls. */
+  min-height: calc(100vh - 118px);
+  min-height: calc(100svh - 118px);
+  display: flex;
+  align-items: center;
+  padding-block: clamp(3rem, 7vw, 5.5rem);
+  scroll-margin-top: 112px;
+}
+.spotlight--alt {
+  background: var(--paper-2);
+}
+.spotlight__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: start;
+}
+/* Alternate panels put the photo on the right; swap the column widths too
+   so the text keeps the wide column. */
+.spotlight--alt .spotlight__grid {
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+}
+.spotlight--alt .spotlight__photo {
+  order: 2;
+}
+.spotlight__photo {
+  /* Stays in view while the trainee's text scrolls past it. */
+  position: sticky;
+  top: 150px;
+  margin: 0;
+  width: 100%;
+  max-width: 380px;
+  justify-self: center;
+}
+.spotlight__photo img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 50% 25%;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  background: linear-gradient(150deg, var(--navy), var(--navy-900));
+}
+.spotlight__num {
+  position: absolute;
+  top: -0.9rem;
+  left: -0.9rem;
+  display: grid;
+  place-items: center;
+  width: 3.4rem;
+  height: 3.4rem;
+  border-radius: 50%;
+  background: var(--navy-900);
+  color: var(--gold);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  box-shadow: var(--shadow);
+}
+.spotlight--alt .spotlight__num {
+  left: auto;
+  right: -0.9rem;
+}
+.spotlight__body .eyebrow {
+  margin-bottom: 0.6rem;
+}
+.spotlight__name {
+  font-size: clamp(2rem, 1.5rem + 2vw, 3rem);
+  margin: 0 0 0.4rem;
+}
+.spotlight__position {
+  margin: 0 0 1.75rem;
+  font-size: 1.05rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
+.spotlight__institution {
+  font-weight: 700;
+  color: var(--navy);
+}
+.spotlight__label {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--navy);
+  margin: 1.6rem 0 0.55rem;
+}
+.spotlight__research {
+  margin: 0;
+  max-width: 62ch;
+}
+.spot-papers {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.7rem;
+}
+.spot-paper {
+  display: block;
+  max-width: 62ch;
+  padding: 0.9rem 1.1rem;
+  border-left: 3px solid var(--gold);
+  border-radius: 0 10px 10px 0;
+  background: var(--paper);
+  box-shadow: 0 8px 24px -18px rgba(0, 27, 51, 0.5);
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.25s var(--ease-out), box-shadow 0.25s var(--ease-out);
+}
+.spotlight:not(.spotlight--alt) .spot-paper {
+  background: var(--paper-2);
+}
+.spot-paper:hover {
+  color: inherit;
+  transform: translateX(4px);
+  box-shadow: 0 12px 30px -18px rgba(0, 27, 51, 0.6);
+}
+.spot-paper__journal {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.spot-paper__title {
+  display: block;
+  margin: 0.25rem 0;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--navy-900);
+}
+.spot-paper:hover .spot-paper__title {
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+}
+.spot-paper__authors {
+  display: block;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+.spot-paper__authors strong {
+  color: var(--navy-900);
+}
+.spot-awards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.35rem;
+}
+.spot-awards li {
+  display: grid;
+  grid-template-columns: 3.2rem 1fr;
+  gap: 0.6rem;
+  line-height: 1.45;
+}
+.spot-awards__year {
+  font-weight: 700;
+  color: var(--gold);
+  font-variant-numeric: tabular-nums;
+}
+.spotlight__cta {
+  margin: 2rem 0 0;
+}
+.spot-foot {
+  padding-block: clamp(2rem, 5vw, 3.5rem);
+}
+
+/* Callout on the Alumni page linking to the spotlight. */
+.spot-callout {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+  padding: 1.1rem 1.4rem;
+  border-radius: var(--radius);
+  background: var(--navy-900);
+  color: #c2d0de;
+  text-decoration: none;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s var(--ease-out), box-shadow 0.3s var(--ease-out);
+}
+.spot-callout:hover {
+  color: #fff;
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lift);
+}
+.spot-callout__faces {
+  display: flex;
+  flex: none;
+}
+.spot-callout__faces img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 50% 25%;
+  border: 2px solid var(--navy-900);
+}
+.spot-callout__faces img + img {
+  margin-left: -12px;
+}
+.spot-callout__text strong {
+  display: block;
+  color: var(--gold);
+  font-size: 1.1rem;
+}
+@media (max-width: 640px) {
+  .spot-callout {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 860px) {
+  .spot-index__list {
+    justify-content: flex-start;
+  }
+  .spot-index__name {
+    font-size: 0.85rem;
+  }
+  .spotlight {
+    min-height: 0;
+  }
+  .spotlight__grid,
+  .spotlight--alt .spotlight__grid {
+    grid-template-columns: 1fr;
+  }
+  .spotlight--alt .spotlight__photo {
+    order: 0;
+  }
+  .spotlight__photo {
+    position: relative;
+    top: auto;
+    max-width: 260px;
+    justify-self: start;
+  }
+  .spotlight--alt .spotlight__num {
+    left: -0.9rem;
+    right: auto;
+  }
+}
+
 /* Publications page */
 .pub-filter {
   display: flex;

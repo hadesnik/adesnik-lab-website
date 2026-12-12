@@ -34,6 +34,19 @@ module.exports = function (eleventyConfig) {
     return match;
   });
 
+  // Escape an author list for HTML and bold one name in it (the trainee on
+  // the spotlight page). Output is marked safe by the caller with | safe.
+  eleventyConfig.addFilter("boldAuthor", (authors, name) => {
+    const esc = (s) =>
+      String(s || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    const text = esc(authors);
+    return name ? text.split(esc(name)).join(`<strong>${esc(name)}</strong>`) : text;
+  });
+
   // "2026-10-07" -> "October 7, 2026" (parsed as UTC so the day never shifts).
   eleventyConfig.addFilter("readableDate", (iso) =>
     new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-US", {

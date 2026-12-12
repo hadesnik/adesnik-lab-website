@@ -11,6 +11,15 @@ intro: Former members of the Adesnik Lab now lead labs, build companies, and pra
 
 <section class="section">
   <div class="wrap">
+    <a class="spot-callout" href="/trainee-spotlight/" data-reveal>
+      <span class="spot-callout__faces" aria-hidden="true">
+        {%- for t in spotlight.trainees %}<img src="{{ t.photo }}" alt="" loading="lazy" />{% endfor -%}
+      </span>
+      <span class="spot-callout__text">
+        <strong>Trainee Spotlight</strong>
+        <span>Former trainees now leading their own labs: their research, recent papers, and honors →</span>
+      </span>
+    </a>
     <div class="alum-grid">
       {% for person in alumni.people %}
         {{ alumnusCard(person) }}
