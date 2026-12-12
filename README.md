@@ -31,6 +31,15 @@ Add an object to the relevant group in `members.json`. Drop a square headshot in
 Add an entry to `preprints` or `published` in `publications.json` (newest first). Include
 a `doi` and/or `pmid` and the site builds the correct links.
 
+### Undergraduate application form
+The Positions page links UC Berkeley undergraduates to a Google Form that only accepts
+sign-ins from UC Berkeley Google accounts; responses collect in a linked Google Sheet.
+The form is built by [`scripts/undergrad-application-form.gs`](scripts/undergrad-application-form.gs)
+(instructions at the top of that file: paste it into script.google.com while signed in
+with a berkeley.edu account and run it). Put the form's link in `site.json` as
+`"undergradApplicationUrl"` — the Apply button only appears once it is set. To change
+the questions, edit the form directly in Google Forms.
+
 ## Running it locally (optional — only for previewing before you push)
 
 Requires Node 18+ and npm.

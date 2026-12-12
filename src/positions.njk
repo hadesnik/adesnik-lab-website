@@ -28,6 +28,41 @@ intro: We are always looking for talented, motivated scientists to join the lab.
       </p>
     </div>
 
+    {# Undergraduate applications go to a Google Form owned by a UC Berkeley
+       account and restricted to Berkeley sign-ins (built by
+       scripts/undergrad-application-form.gs). Its link lives in site.json;
+       the Apply button appears only once that link is set. #}
+    <div class="apply-card" id="undergraduates">
+      <h2>Undergraduate researchers</h2>
+      <p>
+        We welcome applications from undergraduates who are currently enrolled at
+        UC Berkeley. <strong>Only UC Berkeley students can apply</strong>: the
+        application asks you to sign in with your berkeley.edu account.
+      </p>
+      <ul class="apply-notes">
+        <li>Course credit may be given where appropriate.</li>
+        <li>
+          Students who wish to pursue an honors thesis in the lab must begin
+          working in the lab by their junior year.
+        </li>
+        <li>
+          Interested in summer research too? We encourage you to apply to
+          <a href="https://research.berkeley.edu/surf/">SURF</a> and other
+          <a href="https://research.berkeley.edu/">undergraduate research programs</a>.
+        </li>
+      </ul>
+      <p>
+        The application asks for your year, major and any second major or minor,
+        your GPA and major GPA, any prior lab experience, the hours per week you
+        can commit, and 1–2 paragraphs on why you would like to join the lab.
+      </p>
+      {% if site.undergradApplicationUrl %}
+        <p class="apply-cta">
+          <a class="btn btn--gold" href="{{ site.undergradApplicationUrl }}">Apply as a UC Berkeley undergraduate →</a>
+        </p>
+      {% endif %}
+    </div>
+
     <h2 class="openings-title">Open positions</h2>
     <ul class="openings">
       <li class="opening">

@@ -27,6 +27,7 @@
     "email": "hadesnik@berkeley.edu",
     "applicationsEmail": "hadesnik@berkeley.edu"
   },
+  "undergradApplicationUrl": "https://docs.google.com/forms/d/e/1FAIpQLSex9cUQ8vLkX04LpPsu8Qa9qKqUSCjxf09hb-KIQQ7aHo6mRg/viewform",
   "affiliations": [
     { "name": "Department of Neuroscience", "url": "https://neuroscience.berkeley.edu" },
     { "name": "Helen Wills Neuroscience Institute", "url": "https://hwni.berkeley.edu/home" }

@@ -1467,6 +1467,18 @@ p {
 .apply-card p {
   margin: 0;
 }
+.apply-notes {
+  margin: 1rem 0;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.35rem;
+}
+.apply-notes li::marker {
+  color: var(--gold);
+}
+.apply-card .apply-cta {
+  margin-top: 1.5rem;
+}
 .openings-title {
   font-size: 1.6rem;
   margin-bottom: 1rem;
