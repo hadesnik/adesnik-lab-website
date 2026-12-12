@@ -3,9 +3,9 @@
   "people": [
     { "name": "Ian Oldenburg", "current": "Assistant Professor, Rutgers University", "url": "https://oldenburglab.com/", "photo": "/assets/images/ian-oldenburg.jpg" },
     { "name": "Nicolas Pégard", "current": "Associate Professor, University of North Carolina at Chapel Hill", "url": "https://www.nicolaspegard.com/", "photo": "/assets/images/nicolas-pegard.jpg" },
-    { "name": "Scott Pluta", "current": "Assistant Professor, Purdue University", "photo": "/assets/images/scott-pluta.jpg" },
-    { "name": "Hyeyoung Shin", "current": "Assistant Professor, Seoul National University", "url": "https://biosci.snu.ac.kr/neuroshin/en/professor", "photo": "/assets/images/hyeyoung-shin.jpg" },
-    { "name": "Yi Xue", "current": "Assistant Professor, UC Davis (Biomedical Engineering)", "url": "https://cobi.sf.ucdavis.edu/", "photo": "/assets/images/yi-xue.jpg" },
+    { "name": "Scott Pluta", "current": "Visiting Scientist, University of Bremen", "url": "https://www.plutalab.com/", "photo": "/assets/images/scott-pluta.jpg" },
+    { "name": "Hyeyoung Shin", "current": "Assistant Professor, Seoul National University", "url": "https://biosci.snu.ac.kr/neuroshin/en", "photo": "/assets/images/hyeyoung-shin.jpg" },
+    { "name": "Yi Xue", "current": "Associate Professor, UC Davis (Biomedical Engineering)", "url": "https://cobi.ucdavis.edu/", "photo": "/assets/images/yi-xue.jpg" },
     { "name": "Kevin Zhou", "current": "Assistant Professor, University of Michigan", "url": "https://computationaloptics.engin.umich.edu/", "photo": "/assets/images/kevin-zhou.jpg" },
     { "name": "Julia Veit", "current": "Professor of Molecular Neurobiology, University of Bremen", "url": "https://www.veitlab.de/", "photo": "/assets/images/julia-veit.jpg" },
     { "name": "Alan Mardinly", "current": "Chief Scientific Officer and Co-founder, Science Corporation", "photo": "/assets/images/alan-mardinly.jpg" },
