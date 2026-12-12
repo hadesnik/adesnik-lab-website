@@ -38,7 +38,7 @@
       "imageAlt": "Neurons co-expressing a green calcium indicator and a red optogenetic actuator for all-optical control",
       "papers": [
         {
-          "title": "Probing inter-areal computations with a cellular resolution two-photon holographic mesoscope",
+          "title": "Probing inter-areal computations with a two-photon holographic mesoscope",
           "summary": "Brain computation depends on intricately connected yet highly distributed networks, and causally testing hypotheses about inter-areal processing had remained largely out of reach for lack of the necessary technology. This work developed a two-photon holographic mesoscope that simultaneously reads and writes neural activity patterns with near-single-cell resolution across large regions of the mouse cortex. Spatial and temporal sequences of neurons were precisely photoactivated in one or multiple cortical areas while the downstream effects were read out in several other regions, establishing mesoscale holographic optogenetics as a platform for mapping functional connectivity and causal interactions across distributed cortical areas."
         },
         {
