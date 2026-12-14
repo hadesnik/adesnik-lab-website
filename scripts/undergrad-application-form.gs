@@ -206,6 +206,7 @@ function fixUndergradFormText() {
       item.setHelpText(fixMojibake_(item.getHelpText()));
       if (item.getType() === FormApp.ItemType.PARAGRAPH_TEXT &&
           item.getTitle() === 'Why do you want to join the Adesnik Lab?') {
+        item.setHelpText('Please write 1\u20132 paragraphs.');
         item.asParagraphTextItem().setValidation(FormApp.createParagraphTextValidation()
           .setHelpText('Please write 1\u20132 paragraphs (at least 200 characters).')
           .requireTextLengthGreaterThanOrEqualTo(200)
@@ -237,6 +238,16 @@ function fixMojibake_(text) {
     '\u00e2\u20ac\u009d': '\u201d', // right double quote
     '\u00e2\u20ac\u00a6': '\u2026', // ellipsis
     '\u00c2\u00a0': ' ',
+    // Same characters misread as Mac Roman (e.g. an en dash shown as a
+    // single low quote, A-umlaut, i-grave).
+    '\u201a\u00c4\u00ee': '\u2014', // em dash
+    '\u201a\u00c4\u00ec': '\u2013', // en dash
+    '\u201a\u00c4\u00a2': '\u2022', // bullet
+    '\u201a\u00c4\u00f4': '\u2019', // right single quote
+    '\u201a\u00c4\u00fa': '\u201c', // left double quote
+    '\u201a\u00c4\u00f9': '\u201d', // right double quote
+    '\u201a\u00c4\u00b6': '\u2026', // ellipsis
+    '\u00ac\u2020': ' ',
   };
   Object.keys(map).forEach(function (bad) { text = text.split(bad).join(map[bad]); });
   return text;
