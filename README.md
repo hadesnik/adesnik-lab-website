@@ -40,6 +40,11 @@ with a berkeley.edu account and run it). Put the form's link in `site.json` as
 `"undergradApplicationUrl"` — the Apply button only appears once it is set. To change
 the questions, edit the form directly in Google Forms.
 
+A second script, [`scripts/undergrad-applicant-digest.gs`](scripts/undergrad-applicant-digest.gs),
+emails a weekly ranked table of new applicants (Mondays, 8 am). Set it up the same way
+(instructions at the top of the file). Its scoring rubric is in `scoreApplicant_()`. If
+you rename a form question, check that the digest still finds that column.
+
 ## Running it locally (optional — only for previewing before you push)
 
 Requires Node 18+ and npm.
