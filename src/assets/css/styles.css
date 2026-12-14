@@ -27,6 +27,7 @@
   --gap: clamp(1rem, 3vw, 2rem);
   --section-y: clamp(3.5rem, 8vw, 7rem);
   --radius: 14px;
+  --radius-sm: 6px;
   --shadow: 0 18px 50px -24px rgba(0, 27, 51, 0.45);
 
   /* Motion */
@@ -222,7 +223,7 @@ p {
   font-weight: 600;
   font-size: 0.98rem;
   padding: 0.8rem 1.4rem;
-  border-radius: 999px;
+  border-radius: var(--radius-sm);
   border: 1.5px solid transparent;
   text-decoration: none;
   transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease,
@@ -1118,7 +1119,7 @@ p {
   align-items: center;
   gap: 0.55rem;
   padding: 0.3rem 0.75rem 0.3rem 0.3rem;
-  border-radius: 999px;
+  border-radius: var(--radius-sm);
   font-size: 0.9rem;
   font-weight: 600;
   color: var(--muted);
@@ -1416,7 +1417,7 @@ p {
   flex: 1 1 320px;
   padding: 0.75rem 1.1rem;
   border: 1.5px solid var(--line);
-  border-radius: 999px;
+  border-radius: var(--radius-sm);
   font: inherit;
   background: var(--paper);
 }
@@ -1737,7 +1738,7 @@ a.funder__link:hover {
   text-transform: uppercase;
   color: var(--navy);
   background: rgba(224, 169, 59, 0.22);
-  border-radius: 999px;
+  border-radius: var(--radius-sm);
   padding: 0.15rem 0.7rem;
   white-space: nowrap;
 }
